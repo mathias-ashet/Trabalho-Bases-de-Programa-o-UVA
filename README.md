@@ -2,7 +2,7 @@
 
 Programa em C que simula, pelo terminal, o atendimento de uma lanchonete: mostra o cardápio, registra pedidos, calcula o total e gera um relatório de vendas.
 
-## Contexto acadêmico
+## Contexto
 
 - **Disciplina:** Bases de Programação
 - **Curso:** Engenharia de Software
@@ -14,77 +14,77 @@ Anotar pedidos e somar valores manualmente pode gerar erros no atendimento. O si
 
 ## Funcionalidades
 
-| Opção | Função | O que faz |
-|:-----:|--------|-----------|
-| 1 | Mostrar cardápio | Lista o código, o nome e o preço dos produtos |
-| 2 | Realizar pedido | Adiciona itens e quantidades a um novo pedido |
-| 3 | Calcular total | Mostra o valor total do pedido atual |
-| 4 | Consultar pedido | Mostra os itens, os subtotais e o total |
-| 5 | Relatório de vendas | Mostra as unidades vendidas, o total vendido e o produto mais vendido |
-| 0 | Sair | Encerra o programa |
+| Opção | Funcionalidade | O que faz |
+|---|---|---|
+| 1 | Mostrar cardápio | Lista o código, o nome e o preço dos produtos. |
+| 2 | Realizar pedido | Adiciona itens e quantidades a um novo pedido. |
+| 3 | Calcular total | Mostra o valor total do pedido atual. |
+| 4 | Consultar pedido | Mostra os itens, os subtotais e o total. |
+| 5 | Relatório de vendas | Mostra as unidades vendidas, o total vendido e o produto mais vendido. |
+| 0 | Sair | Encerra o programa. |
 
-### Cardápio
+## Cardápio
 
 | Código | Produto | Preço |
-|:------:|---------|------:|
+|---|---|---|
 | 1 | Hambúrguer | R$ 18,00 |
 | 2 | X-Burger | R$ 22,00 |
 | 3 | Batata frita | R$ 12,00 |
 | 4 | Refrigerante | R$ 7,00 |
 | 5 | Suco | R$ 8,00 |
 
-### Regras do sistema
+## Regras do sistema
 
 - Cada pedido aceita até 99 unidades de cada produto.
-- Entradas inválidas (letras, números decimais ou valores fora do intervalo) são recusadas e o programa pede para digitar novamente.
-- Ao iniciar um novo pedido, o pedido anterior é substituído, mas continua contando no relatório de vendas.
-- Em caso de empate no produto mais vendido, aparece o que vem primeiro no cardápio.
+- Entradas inválidas (letras, números decimais ou valores fora do intervalo permitido) são recusadas, e o programa solicita uma nova entrada.
+- Ao iniciar um novo pedido, o pedido anterior é substituído, mas continua sendo contabilizado no relatório de vendas.
+- Em caso de empate no produto mais vendido, aparece aquele que vem primeiro no cardápio.
 - Antes do primeiro pedido, as opções 3, 4 e 5 mostram um aviso de que ainda não há pedido ou venda registrada.
-- Os dados não são salvos: ao fechar o programa, as vendas são apagadas.
+- Os dados não são salvos: ao fechar o programa, as informações sobre os pedidos e as vendas são apagadas.
 
-## Conceitos de programação usados
+## Conceitos de programação utilizados
 
-- Tipos de dados (`int`, `float` e `char`)
-- Constantes com `#define`
-- Operadores aritméticos, relacionais e lógicos
-- Condicionais (`if`, `else if`, `else` e `switch-case`)
-- Repetições (`for`, `while` e `do-while`)
-- Vetores
-- Funções, com protótipos, parâmetros e retorno
-- Validação de entrada de dados
+- Tipos de dados (`int`, `float` e `char`).
+- Constantes com `#define`.
+- Operadores aritméticos, relacionais e lógicos.
+- Estruturas condicionais (`if`, `else if`, `else` e `switch-case`).
+- Estruturas de repetição (`for`, `while` e `do-while`).
+- Vetores.
+- Funções com protótipos, parâmetros e retorno.
+- Validação de entrada de dados.
 
-No código, os comentários marcados com `REQ:` indicam onde os requisitos do trabalho foram usados.
+No código, os comentários identificados com `REQ:` indicam onde os requisitos do trabalho foram utilizados.
 
 ## Como executar
 
-O projeto foi feito para rodar direto no navegador, sem instalar nada. Ele foi baseado no [OneCompiler](https://onecompiler.com/c), mas também pode ser executado em outros compiladores online, como o [Programiz](https://www.programiz.com/c-programming/online-compiler/).
+O programa pode ser executado em compiladores online, como o OneCompiler e o Programiz, sem necessidade de instalar um compilador.
 
-### No OneCompiler
+### Execução no OneCompiler
 
-1. Abra o [OneCompiler para C](https://onecompiler.com/c).
-2. Apague o código de exemplo e cole o conteúdo do arquivo `lanchonete.c`.
-3. No campo **STDIN**, digite antes de executar tudo o que seria respondido no programa, um valor por linha. Para o pedido do exemplo abaixo:
+1. Acesse o [OneCompiler para C](https://onecompiler.com/c).
+2. Apague o código de exemplo.
+3. Abra o arquivo `lanchonete_2.0.c` deste repositório e copie seu conteúdo.
+4. Cole o código no editor.
+5. No campo `STDIN`, insira as respostas que seriam digitadas durante a execução, colocando um valor por linha.
+6. Clique em **Run** para executar o programa.
 
-   ```text
-   2
-   2
-   2
-   S
-   4
-   1
-   N
-   4
-   0
-   ```
+Como as respostas são enviadas de uma vez, elas não aparecem na tela junto às perguntas.
 
-4. Clique em **Run**.
+### Exemplo de entrada
 
-Como as respostas são enviadas de uma vez, elas não aparecem na tela junto das perguntas.
+Para realizar um pedido de 2 X-Burgers e 1 refrigerante, consultar o pedido e encerrar o programa:
 
-### No Programiz
-
-1. Abra o compilador, apague o exemplo e cole o código.
-2. Clique em **Run** e responda às perguntas no terminal, uma de cada vez.
+```text
+2
+2
+2
+S
+4
+1
+N
+4
+0
+```
 
 ## Exemplo de uso
 
@@ -98,6 +98,7 @@ Pedido de 2 X-Burgers e 1 refrigerante:
 4 - Consultar pedido
 5 - Relatorio de vendas
 0 - Sair
+
 Escolha uma opcao: 2
 
 ===== CARDAPIO =====
@@ -110,22 +111,18 @@ Escolha uma opcao: 2
 Codigo do produto (1 a 5): 2
 Quantidade (1 a 99): 2
 Item adicionado ao pedido.
+
 Deseja adicionar outro item? (S/N): S
 
 Codigo do produto (1 a 5): 4
 Quantidade (1 a 99): 1
 Item adicionado ao pedido.
+
 Deseja adicionar outro item? (S/N): N
 
 Pedido registrado!
 
 ===== LANCHONETE =====
-1 - Mostrar cardapio
-2 - Realizar pedido
-3 - Calcular total
-4 - Consultar pedido
-5 - Relatorio de vendas
-0 - Sair
 Escolha uma opcao: 4
 
 RESUMO DO PEDIDO
